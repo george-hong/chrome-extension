@@ -1,0 +1,13 @@
+{
+    "name": "注入脚本-动态",
+    "description": "Base Level Extension",
+    "version": "1.0",
+    "manifest_version": 3,
+    "action": {
+      "default_icon": "sc.png"
+    },
+    "permissions": ["scripting", "activeTab"],
+    "background": {
+      "service_worker": "background.js"
+    }
+  }
